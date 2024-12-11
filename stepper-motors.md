@@ -1,9 +1,9 @@
 # TwoTrees 17HS4023 NEMA 17 pancake
 Twotrees Stepper Motor Nema 17 1.0A Stepper Motors, 17HS4023
 
-![17HS4023 Mechanical](./assets/17HS4023_mech.jpg)
-
 ![17HS4023 Specification](./assets/17HS4023_spec.jpg)
+
+![17HS4023 Mechanical](./assets/17HS4023_mech.jpg)
 
 ##  Product description
 Package including:5pcs 17HS4023

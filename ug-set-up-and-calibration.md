@@ -1,0 +1,61 @@
+# Overview
+There are two different calibrations that affect the accuracy of a differential drive robot; namely the wheel diameter and the axel distance (the distance between the wheels).  The wheel diameter calibration changes both linear and rotational accuracy and the axel distance changes only the rotational accuracy.  Therefore it is necessary to calibrate wheel diameter first.
+
+Note: The following calculations are available in the documentation folder of the git repo as VT2_Calibrations.ods (LibreOffice open document spreadsheet).
+
+# Linear calibration
+Linear calibration is basically correction to the set wheel diameter.  Since the wheel diameter can vary due to printing tolerances and the profile of the O-ring tire, it is necessary to correct any error.
+
+Linear calibration should be performed before rotational calibration.
+
+## Number of rotations
+You can calculate the number of wheel rotations required to traverse a number of millimetres using the formula:
+
+`Number of Rotations = Distance to Traverse (mm) / Wheel Circumference (mm)`
+
+The wheel circumference is calculated as:
+
+`Circumference = π * Wheel Diameter`
+
+Note that one 'rotation' is the number of steps required based on the stepper microstep settings.  This is usually 800 steps per rotation.
+
+## Traversed distance
+The reverse of this is calculating the circumference based on the actual traversed distance:
+
+`Wheel Diameter = Distance Traversed​ / (Rotations * π)`
+
+## Calculating linear calibration error
+You can calculate the difference in wheel diameter based on the expected and observed traversed distances:
+
+```
+  Calculate the expected wheel diameter:
+    Dexpected = Expected Distance / (Rotations * π)
+
+  Calculate the observed wheel diameter:
+    Dobserved = Observed Distance / (Rotations * π)
+
+  Calculate the difference:
+    Difference = Dobserved − Dexpected
+```
+
+# Calculating rotational calibration error
+Before calculating the rotational calibration error you must first establish the observed wheel diameter as this is required for the basis of the rotational calculations.
+
+Rotational calibration is basically a correction to the axel distance (the distance between the centre points of the left and right wheels).  Since the axel distance can vary due to printing tolerances and the position of the wheels on the motor shafts, it is necessary to correct any error.
+
+This error will be seen when the linear calibration is correct but the robot fails to turn the expected number of degrees on it's axis.
+
+# Number of rotations
+The axel distance describes the diameter of the turning circle followed by the robot when pivoting around it's fulcrum.  In order to pivot a full 360 degrees the wheels must travel the circumference of the turning circle. So the number of degrees is converted into distance and then (using the linear calculation above) this distance is expressed in rotations.
+
+```
+circumference = π * axel distance
+distance to traverse (mm) = (circumference / 360) * degrees
+Number of Rotations = Distance to Traverse (mm) / Wheel Circumference (mm)
+```
+
+This means that, given a measured number of degrees rotated we can calculate the observed axel distance:
+
+`Axle Distance = (Rotations * Wheel Circumference * (360 / Degrees)) / ​​π`
+
+This in turn allows us to calculate the difference between the expected and observed axel distance (providing the required cali-axel parameter).

@@ -19,8 +19,6 @@ In Case of an Emergency: If a battery catches fire or leaks, evacuate the area a
 
 **Disclaimer**: The information provided here is for general safety awareness only. Always follow manufacturer guidelines and consult a professional for specific concerns related to lithium-ion batteries.
 
-The content of this wiki is for general information purposes only and does not constitute advice. The author tries to provide content that is true and accurate as of the date of writing; however, we give no assurance or warranty regarding the accuracy, timeliness, or applicability of any of the contents. Visitors to this wiki should not act upon it's content or information without first seeking appropriate professional advice.
-
 # Battery Pack
 ## Wire lengths
 - 24 AWG with 5mm strip

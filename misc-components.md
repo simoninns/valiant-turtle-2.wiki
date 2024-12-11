@@ -6,4 +6,6 @@ Ball bearing
 
 Power Switch
 
+4mm Bullet Connectors
+
 Pen

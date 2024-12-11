@@ -52,4 +52,6 @@ XYWHPGV 50 Pairs 18650 Battery Negative to Positive Conversion Spring Contact Ni
 
 https://www.amazon.se/dp/B0CM8LJG52?ref=ppx_yo2ov_dt_b_fed_asin_title
 
+Size: 18.5 x 16 x 0.3mm / 0.728 x 0.63" x 0.012" (L*W*T): 
+
 ![Battery Terminals](./assets/battery_terminals.jpg)

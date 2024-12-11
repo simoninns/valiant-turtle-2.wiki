@@ -37,6 +37,8 @@ Note: For bullet connectors trim the 5mm tinned wire to 3mm
 ![Battery Pack Wiring 1](./assets/battery_pack1.png)
 ![Battery Pack Wiring 1](./assets/battery_pack2.png)
 
+Note: Double and triple check the wiring before inserting live batteries.
+
 ## Internal pictures
 ![Battery Pack Front](./assets/battery_pack_front.jpg)
 ![Battery Pack Left](./assets/battery_pack_left.jpg)

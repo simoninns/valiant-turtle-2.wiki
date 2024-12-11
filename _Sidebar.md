@@ -34,3 +34,6 @@
 - [Micropython firmware](dg-micropython-firmware)
 - [Cloning the repository](dg-cloning-the-repository)
 - [RS232C Serial](dg-rs232c-serial)
+
+## Misc
+- [General Disclaimers](general-disclaimers)

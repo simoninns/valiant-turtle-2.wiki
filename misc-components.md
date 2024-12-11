@@ -44,3 +44,6 @@ Mini SPST AC 125V 6A 3-Pin 2-Pin ON Mode Switches
 4mm gold-plated bullet connectors are commonly used in remote-control vehicle power connections.  The following table shows the required dimensions:
 
 ![Bullet Connectors](./assets/4mm_bullet.png)
+
+# 3M Bumpon feet
+13mm 3M bumpon feet (square).  Charger requires 4.  Communicator requires 4.

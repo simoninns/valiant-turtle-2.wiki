@@ -58,7 +58,7 @@ A small expansion header is provided allowing up to three physical switches/butt
 ## IR interface
 The communicator supports a 4 LED IR interface compatible with the original Valiant Turtle.  In combination with both serial and parallel interfaces, this allows the communicator to act as a drop-in replacement for the original Commander MKII.
 
-# Status LEDs
+## Status LEDs
 The communicator provides green and blue status LEDs for general status and bluetooth status display.
 
 ## Raspberry Pico W

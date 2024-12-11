@@ -19,9 +19,21 @@ Used in the charger for PCB mounting:
 # Ball bearing
 The caster wheel uses a 20mm steel ball bearing.
 
-![20mm Ball Bearing](./assets/ball_bearing.jpg)
-
 # 9G Servo
+Tower Pro SG90
+
+Specifications:
+* Weight: 9g
+* Dimension: 23×12.2x29mm
+* Stall torque: 1.8kg/cm(4.8v)
+* Gear type: POM gear set
+* Operating speed: 0.1sec/60degree(4.8v)
+* Operating voltage: 4.8v
+* Temperature range: 0℃_ 55℃
+* Dead band width: 1us
+* Power Supply: Through External Adapter
+* servo wire length: 25 cm
+* Servo Plug: JR (Fits JR and Futaba)
 
 # Power Switch
 

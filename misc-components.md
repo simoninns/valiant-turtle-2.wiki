@@ -5,7 +5,9 @@ The communicator uses 4 of `M3 x 6mm DIN 912` to mount the PCB to the case.
 
 The charger uses 2 of `M2.5 x 6mm DIN 912` to mount the charger PCB.
 
-![M3x10 DIN 912](./assets/inserts/M3_DIN912.jpg)
+![M3x10 DIN 912](./assets/M3_DIN912.jpg)
+
+Note: DIN 912 is used due to the small head size and its suitability for use with automatic drivers.
 
 # Threaded inserts
 Used throughout the robot and communicator:

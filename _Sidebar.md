@@ -25,12 +25,12 @@
 - [Parallel Cable](parallel-cable)
 
 ## User Guides
-[Set-up and calibration](ug-set-up-and-calibration)
-[Interactive Mode](ug-interactive-mode)
-[Host Mode](ug-host-mode)
-[Acornsoft Logo Extension](ug-acornsoft-logo)
+- [Set-up and calibration](ug-set-up-and-calibration)
+- [Interactive Mode](ug-interactive-mode)
+- [Host Mode](ug-host-mode)
+- [Acornsoft Logo Extension](ug-acornsoft-logo)
 
 ## Development Guides
-[Micropython firmware](dg-micropython-firmware)
-[Cloning the repository](dg-cloning-the-repository)
-[RS232C Serial](dg-rs232c-serial)
+- [Micropython firmware](dg-micropython-firmware)
+- [Cloning the repository](dg-cloning-the-repository)
+- [RS232C Serial](dg-rs232c-serial)

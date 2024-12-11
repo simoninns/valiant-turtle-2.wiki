@@ -5,7 +5,7 @@ The host must first get the communicator into host mode by sending "HOST<CR>" or
 
 Then the host sends little-endian 16-bit unsigned values for the command and parameters:
 ```
-<command ID><parameter0><parameter1><parameter2>
+<command ID><parameter0><parameter1><parameter2><parameter3>
 ```
 Note that host mode only enforces the minimum number of required parameters.  To decrease host program complexity it is fine to send all three parameters for all commands (even those that require no parameters).
 

@@ -12,6 +12,7 @@
 - [DRV8825 Stepper Driver](drv8825-stepper-driver)
 - [18650 Batteries](18650-batteries)
 - [Qwiic Interface](qwiic-interface)
+- [Misc Components](misc-components)
 
 ## Electronics
 - [Robot Electronics](robot-electronics)

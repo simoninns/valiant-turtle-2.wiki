@@ -1,0 +1,78 @@
+# Robot Mainboard
+## 8 pin header for DRV8825 breakout boards	
+- Mfr. Part No. M20-7820842
+- Mouser Part No. 855-M20-7820842
+- Harwin
+- Headers & Wire Housings 8 PIN SIL VERTICAL SOCKET GOLD+TIN
+
+## SS34 Schottky Diode
+- Mfr. Part No. B340-13-F
+- Mouser Part No. 621-B340-F
+- Diodes Incorporated
+- Schottky Diodes & Rectifiers 40V 3A
+
+## 100uH Inductor
+- Mfr. Part No. SDR1307A-101K 
+- Mouser Part No. 652-SDR1307A-101K 
+- Bourns
+- Power Inductors - SMD Power Inductors - SMD 100uH 10% SMD 1307 AEC-Q200 
+
+## 1000uF Capacitor
+- Mfr. Part No. EEE-FN1C102UL
+- Mouser Part No. 667-EEE-FN1C102UL
+- Panasonic
+- Aluminium Electrolytic Capacitors - SMD 16VDC 1000uF 20% 10x10.2mm AEC-Q200
+
+## 100uF Capacitor
+- Mfr. Part No. EEE-FK1E101AP
+- Mouser Part No. 667-EEE-FK1E101AP
+- Panasonic
+- Aluminium Electrolytic Capacitors - SMD 100UF 25V FK SMD
+
+## Switching regulator 5V
+- Mfr. Part No. LM2576-5.0WU
+- Mouser Part No. 998-LM2576-5.0WU
+- Microchip Technology 	Switching Voltage Regulators 3A Step-Down SMPS Regulator
+
+## INA260 Power monitor
+- Mfr. Part No. INA260AIPW
+- Mouser Part No. 595-INA260AIPW
+- Texas Instruments 
+- Current & Power Monitors & Regulators 36V, 16-bit, precision i2c output current/voltage/power monitor w/ int. shunt resistor 16-TSSOP -40 to 125
+ 
+## LM1117-3.3
+- Mfr. Part No. LM1117MPX-3.3/NOPB
+- Mouser Part No. 926-LM1117MPX3.3NOPB
+- Texas Instruments
+- LDO Voltage Regulators 800MA LDO LINEAR REG
+
+## QWIIC Connector
+- Mfr. Part No. 4208
+- Mouser Part No. 485-4208
+- Adafruit
+- Adafruit Accessories JST SH 4-pin Right Angle Connector (10-pack) - Qwiic Compatible
+
+## EEPROM
+- Manufacturer Part Number: 24LC16BT-I/OT
+- Distrelec Article Number: 173-53-967
+- Microchip
+- 24LC16BT-I/OT - EEPROM I²C / 2-Wire Serial 16KB 400kHz 900ns SOT-23, Microchip
+
+## 74HCT14
+TBA
+
+## WS2812 (for PCB)
+- Manufacturer Part Number: COM-16346
+- Mouser Part No. 474-COM-16346
+- SparkFun
+- Led Lighting Bars & Strips SMD LED - RGB WS2812B (Strip of 50)
+- Note: Widely available on Amazon
+
+## WS2812 (for eyes)
+- Manufacturer Part Number: 333054
+- Mouser Part No. 392-333054
+- Soldered
+- LED Lighting Development Tools Smart LED pixel board, WS2812B
+- Note: Widely available on Amazon
+
+

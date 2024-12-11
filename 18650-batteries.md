@@ -1,4 +1,6 @@
-# 18650s Without protection
+# Overview
+The project can use most 18650s Li-Ion batteries (without protection).  The battery used for testing is shown below.
+
 ## Samsung INR18650-25S
 - Flat-top positive terminal
 - 2500mAh

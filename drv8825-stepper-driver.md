@@ -4,6 +4,8 @@
 # Stepper connection
 There are two pairs of wires which are connected to the two coils of the motor. The wires from one coil get connected to A1 and A2 and the other to B1 and B2, the polarity isn't important.
 
+See section [Stepper Motors](stepper-motors) for details of the required cable.
+
 # Microstep settings
 Stepper motors typically have a step size of 1.8° or 200 steps per revolution, this refers to full steps. A microstepping driver such as the DRV8825 allows higher resolutions by allowing intermediate step locations. This is achieved by energizing the coils with intermediate current levels.
 

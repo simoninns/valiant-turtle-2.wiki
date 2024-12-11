@@ -8,5 +8,7 @@
 - 18.33mm x 64.85mm
 - 45.8g
 
+![Batteries](./assets/INR18650-25S.jpg)
+
 # Notes
 Fully charged, 4x18650 supplies 16V (4V per cell), 10V should be the minimum cut-off value

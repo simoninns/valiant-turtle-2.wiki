@@ -1,4 +1,6 @@
 ## Communication traces
+The following traces show the output from the PIO based IR signal generation in the firmware.
+
 Note: Trace timings are not affected by the serial UART bps speed
 
 ### Sending 0x01

@@ -51,3 +51,5 @@ https://www.amazon.se/dp/B08F2H2MXG?ref=ppx_yo2ov_dt_b_fed_asin_title
 XYWHPGV 50 Pairs 18650 Battery Negative to Positive Conversion Spring Contact Nickel Plate 18.5mm x 16mm:
 
 https://www.amazon.se/dp/B0CM8LJG52?ref=ppx_yo2ov_dt_b_fed_asin_title
+
+![Battery Terminals](./assets/battery_terminals.jpg)

@@ -36,8 +36,13 @@ Specifications:
 * Servo Plug: JR (Fits JR and Futaba)
 
 # Power Switch
+Mini SPST AC 125V 6A 3-Pin 2-Pin ON Mode Switches
+
+![Toggle Switch](./assets/inserts/toggle_switch.jpg)
 
 # 4mm Bullet Connectors
+4mm gold-plated bullet connectors are commonly used in remote-control vehicle power connections.  The following table shows the required dimensions:
 
+![Bullet Connectors](./assets/inserts/4mm_bullet.png)
 
-Pen
+# Pen

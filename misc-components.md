@@ -13,10 +13,11 @@ The caster wheel uses a 20mm steel ball bearing.
 
 ![20mm Ball Bearing](./assets/ball_bearing.jpg)
 
-9G Servo
+# 9G Servo
 
-Power Switch
+# Power Switch
 
-4mm Bullet Connectors
+# 4mm Bullet Connectors
+
 
 Pen

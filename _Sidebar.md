@@ -31,6 +31,7 @@
 - [Acornsoft Logo Extension](ug-acornsoft-logo)
 
 ## Development Guides
+- [Infrared Communication](IR-communication)
 - [Micropython firmware](dg-micropython-firmware)
 - [Cloning the repository](dg-cloning-the-repository)
 - [RS232C Serial](dg-rs232c-serial)

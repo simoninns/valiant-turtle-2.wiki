@@ -68,10 +68,7 @@ Body right (with support enforcer)
 * Pen holder top large
 * Pen holder top medium
 * Pen holder top small
-* Servo horn
-
-*
-
+* Servo horn (with support enforcer)
 
 ## Robot Black
 ## Robot Orange

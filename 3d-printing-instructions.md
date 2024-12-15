@@ -54,10 +54,13 @@ For details of the type of threaded inserts used, please see the following page:
 
 # Suggested printing order
 ## Robot Beige
+### 5h15
 Body left (with support enforcer)
 
+### 5h15
 Body right (with support enforcer)
 
+### 5h55
 * Head
 * Head cover
 * Pen holder base
@@ -66,6 +69,8 @@ Body right (with support enforcer)
 * Pen holder top medium
 * Pen holder top small
 * Servo horn
+
+*
 
 
 ## Robot Black

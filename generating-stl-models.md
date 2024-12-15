@@ -17,3 +17,11 @@ bash ./generate_openscad_files.sh
 cd ../robot
 bash ./generate_openscad_files.sh
 ```
+
+This will generate files under several directories (as required for each model):
+
+* dxf (DXF files for use with KiCAD)
+* stl (STL models for 3D printing)
+* stl_support_enforcers (STL support enforcers to assist printing)
+* svg (SVG diagrams)
+

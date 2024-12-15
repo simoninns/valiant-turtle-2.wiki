@@ -51,3 +51,12 @@ The robot should be printed using a textured heat-bed surface such as the "Satin
 Note that all screw holes in the model are designed to have threaded inserts inserted into the plastic parts.  This requires the correct heat-insert tools.
 
 For details of the type of threaded inserts used, please see the following page: [Misc parts](misc-components)
+
+# Suggested printing order
+## Robot Beige
+* Body left (with support enforcer)
+* Body right (with support enforcer)
+
+## Robot Black
+## Robot Orange
+## Robot Green

@@ -1,6 +1,7 @@
 - [Home](Home)
 
 ## 3D Printed Construction
+- [3D Printing Instructions](3d-printing-instructions)
 - [Robot Construction](robot-construction)
 - [Battery Construction](battery-construction)
 - [Charger Construction](charger-construction)

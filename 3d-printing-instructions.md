@@ -3,6 +3,8 @@ The Valiant Turtle 2 is designed for printing using PETG.  Please note that PLA 
 
 The colour of the filament is not important (except for the transparent parts designed to transmit light).
 
+In order to see the original colour of the various parts simply load them in OpenSCAD and set the rendering mode to "Display". This will colour the various parts according to the project's original colour-scheme.
+
 ## Beige PETG
 The beige parts are printed using Das Filament Beige PETG:
 

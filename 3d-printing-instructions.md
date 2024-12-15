@@ -3,29 +3,44 @@ The Valiant Turtle 2 is designed for printing using PETG.  Please note that PLA 
 
 The colour of the filament is not important (except for the transparent parts designed to transmit light).
 
-# Beige PETG
+## Beige PETG
 The beige parts are printed using Das Filament Beige PETG:
 
 https://www.dasfilament.de/filament-spools/petg-1-75-mm/432/petg-filament-1-75-mm-beige?c=35
 
-# Transparent PETG
+## Transparent PETG
 The clear transparent parts are printed using Das Filament Natur
 
 https://www.dasfilament.de/filament-spools/petg-1-75-mm/136/petg-filament-1-75-mm-natur?c=35 PETG:
 
-# Transparent Green PETG
+## Transparent Green PETG
 The transparent green shell is printed using Verbatim PETG transparent green:
 
 https://www.3djake.se/verbatim/pet-g-transparent-green?sai=4770
 
-# Black PETG
+## Black PETG
 The black parts are printed using Prusament PETG Jet Black:
 
 https://www.prusa3d.com/product/prusament-petg-jet-black-1kg/
 
-# Orange PETG
+## Orange PETG
 The orange parts are printed using Prusament PETG Prusa Orange:
 
 https://www.prusa3d.com/product/prusament-petg-prusa-orange-1kg/
 
-# Slicer settings
+# Slicer/Print settings
+## Prusaslicer settings
+Unless otherwise noted the Prusaslicer settings for printing should be as follows:
+
+Print settings:
+
+* .20mm (Quality)
+* 15% infill (Gyroid)
+
+If supports are required they should be found in the `stl_support_enforcers` directory.  Support enforcers should share the same name as the associated part with "_support_enforcer" prepended to the filename.
+
+## Orientation
+All printable STL files should already be in the correct orientation for printing so no rotation should be required.
+
+## Print-bed
+The robot should be printed using a textured heat-bed surface such as the "Satin Powder-coated Print Sheet" available from Prusa.

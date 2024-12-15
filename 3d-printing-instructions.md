@@ -55,7 +55,18 @@ For details of the type of threaded inserts used, please see the following page:
 # Suggested printing order
 ## Robot Beige
 * Body left (with support enforcer)
+
 * Body right (with support enforcer)
+
+* Head
+* Head cover
+* Pen holder base
+* Pen holder cap
+* Pen holder top large
+* Pen holder top medium
+* Pen holder top small
+* Servo horn
+
 
 ## Robot Black
 ## Robot Orange

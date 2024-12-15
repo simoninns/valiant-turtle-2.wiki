@@ -54,9 +54,9 @@ For details of the type of threaded inserts used, please see the following page:
 
 # Suggested printing order
 ## Robot Beige
-* Body left (with support enforcer)
+Body left (with support enforcer)
 
-* Body right (with support enforcer)
+Body right (with support enforcer)
 
 * Head
 * Head cover

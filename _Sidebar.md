@@ -32,6 +32,7 @@
 - [Acornsoft Logo Extension](ug-acornsoft-logo)
 
 ## Development Guides
+- [Generating STL models](generating-stl-models)
 - [Infrared Communication](IR-communication)
 - [Micropython firmware](dg-micropython-firmware)
 - [Cloning the repository](dg-cloning-the-repository)

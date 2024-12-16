@@ -70,9 +70,12 @@ Body right (with support enforcer)
 * Pen holder top small
 * Servo horn (with support enforcer)
 
-### 1h15
+### 4h45
 * Battery pack BMS bracket
 * Stand lower cover (with support enforcer)
+* Stand upper cover (with support enforcer)
+* Battery lower cover (with support enforcer)
+* Battery upper cover (with support enforcer)
 
 ## Robot Black
 ## Robot Orange

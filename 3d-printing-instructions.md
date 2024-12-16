@@ -80,6 +80,10 @@ Body right (with support enforcer)
 ### 2h25
 * Stand
 
+### 4h02
+* Motor bay left
+* Motor bay right
+
 ## Robot Black
 ## Robot Orange
 ## Robot Green

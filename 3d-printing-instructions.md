@@ -77,6 +77,9 @@ Body right (with support enforcer)
 * Battery lower cover (with support enforcer)
 * Battery upper cover (with support enforcer)
 
+### 2h25
+* Stand
+
 ## Robot Black
 ## Robot Orange
 ## Robot Green

@@ -52,13 +52,13 @@ Note that all screw holes in the model are designed to have threaded inserts ins
 
 For details of the type of threaded inserts used, please see the following page: [Misc parts](misc-components)
 
-# Suggested printing order
-## Robot Beige
+# Robot - Suggested printing order
+## Beige
 ### 5h15
-Body left (with support enforcer)
+* Body left (with support enforcer)
 
 ### 5h15
-Body right (with support enforcer)
+* Body right (with support enforcer)
 
 ### 5h55
 * Head
@@ -84,6 +84,13 @@ Body right (with support enforcer)
 * Motor bay left
 * Motor bay right
 
-## Robot Black
-## Robot Orange
-## Robot Green
+## Black
+## Orange
+## Green
+
+# Communicator - Suggested printing order
+## Beige
+### 5h10
+* Case base
+* Case top
+* Panel front

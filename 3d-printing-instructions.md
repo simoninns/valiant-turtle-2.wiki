@@ -90,7 +90,9 @@ For details of the type of threaded inserts used, please see the following page:
 
 # Communicator - Suggested printing order
 ## Beige
-### 5h10
+### 5h15
 * Case base
 * Case top
 * Panel front
+* IR cover lock
+

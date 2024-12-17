@@ -45,6 +45,10 @@ The robot mainboard is linked to the control system over a wireless Bluetooth li
 The robot's mainboard has a small EEPROM to allow configuration settings to be stored and recalled across restarts.  The EEPROM provides 16Kbits of storage (2Kbytes).
 
 # Communicator features
+
+Note:
+The communicator is only required when using the Valiant Turtle 2 with retro computer systems (modern computers can communicate directly with the robot using Bluetooth LE).  The communicator is design to work with both the Valiant Turtle 2 and the original Valiant Turtle (over an IR interface).
+
 ## Full-duplex serial port with flow control
 In keeping with the original Valiant Turtle Commander MKII the communicator has hardware-flow control.  In addition it supports full-duplex communication at RS232 levels for maximum compatibility with retro-computer hardware.
 

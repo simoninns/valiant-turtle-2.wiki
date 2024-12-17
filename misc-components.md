@@ -19,6 +19,11 @@ Used in the charger for PCB mounting:
 # Ball bearing
 The caster wheel uses a 20mm steel ball bearing.
 
+# O-Rings
+The wheels require rubber O-rings for grip.  The required O-Ring is as follows:
+
+```R31 - AS 568 225 - ID=47.22, OD=54.28, section=3.53```
+
 # 9G Servo
 Tower Pro SG90
 

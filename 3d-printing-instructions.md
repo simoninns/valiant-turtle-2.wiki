@@ -96,3 +96,14 @@ For details of the type of threaded inserts used, please see the following page:
 * Panel front
 * IR cover lock
 
+# Charger - Suggested printing order
+## Beige
+### 1h0
+* Lid (with support enforcer)
+
+# Acorn Userport Adapter - Suggested printing order
+## Beige
+### 1h20
+* Case bottom (with support enforcer)
+* Case top (with support enforcer)
+

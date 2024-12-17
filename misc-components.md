@@ -56,3 +56,9 @@ Mini SPST AC 125V 6A 3-Pin 2-Pin ON Mode Switches
 # Super Glue
 Most instant bond glues will work.  I used UHU Super Glue - ultra fast liquid.  The liquid flows easier into parts for better bonds. Gel can be used, but is more difficult to apply in small spaces.
 
+# Crimping Tools
+## JST-XHP 2.54mm
+The JST-XHP connectors and plugs are used for most of the cable-to-board connector requirements.
+
+## Dupont 2.54mm
+The pen servo on the robot mainboard uses a dupont connector.  A crimping tool is required to shorten the cable (it can be cable tied instead if a tool isn't available).

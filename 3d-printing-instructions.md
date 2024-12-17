@@ -85,6 +85,19 @@ For details of the type of threaded inserts used, please see the following page:
 * Motor bay right
 
 ## Black
+### 14h00
+* 2x Battery clip
+* 2x Battery pack (with support enforcer)
+* 2x Battery pack connector cover
+* 2x Battery pack connector lock
+* 2x Eye surround
+* 2x Main PCB mounts front
+* 1x Main PCB mount back
+* 3x Main PCB screw washers
+* Male connector back (with support enforcer)
+* Male connector front (with support enforcer)
+
+
 ## Orange
 ## Green
 

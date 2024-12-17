@@ -97,6 +97,13 @@ For details of the type of threaded inserts used, please see the following page:
 * Male connector back (with support enforcer)
 * Male connector front (with support enforcer)
 
+### 6h10
+* 4x Aux PCB Mount
+* Motor mount left
+* Motor mount right
+* Servo holder
+* Wheel left
+* Wheel right
 
 ## Orange
 ## Green
@@ -109,10 +116,20 @@ For details of the type of threaded inserts used, please see the following page:
 * Panel front
 * IR cover lock
 
+## Black
+### 1h05
+* Panel left
+* Panel right
+* LED holder
+
 # Charger - Suggested printing order
 ## Beige
 ### 1h0
 * Lid (with support enforcer)
+
+## Black
+### 6h00
+* Base
 
 # Acorn Userport Adapter - Suggested printing order
 ## Beige

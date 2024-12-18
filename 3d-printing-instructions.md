@@ -110,6 +110,8 @@ For details of the type of threaded inserts used, please see the following page:
 * Light pipe
 
 ## Orange
+### 0h03
+* Logotype
 
 ## Green
 ### 12h15

@@ -105,8 +105,18 @@ For details of the type of threaded inserts used, please see the following page:
 * Wheel left
 * Wheel right
 
+## Transparent
+### 0h10
+* Light pipe
+
 ## Orange
+
 ## Green
+### 12h15
+* Shell (with support enforcer)
+
+Note: Set support enforcers only and change Print Settings -> Support material -> Style - to "snug"
+
 
 # Communicator - Suggested printing order
 ## Beige
@@ -141,6 +151,10 @@ Note: Parts that are designed for an MMU can be combined and printed in a single
 ## Black
 ### 6h00
 * Base
+
+## Transparent
+### 0h10
+* Light pipe
 
 # Acorn Userport Adapter - Suggested printing order
 ## Beige

@@ -122,6 +122,13 @@ For details of the type of threaded inserts used, please see the following page:
 * Panel right
 * LED holder
 
+## Multi-material
+Note: Parts that are designed for an MMU can be combined and printed in a single filament colour if no MMU is available.
+
+### Label 0h30
+* Label (Black)
+* Logo (Orange)
+
 # Charger - Suggested printing order
 ## Beige
 ### 1h0

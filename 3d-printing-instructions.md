@@ -131,7 +131,7 @@ Note: Parts that are designed for an MMU can be combined and printed in a single
 
 ### Panel Back 0h35
 * Panel back (Black)
-* Panel back text (White)
+* Panel back text (Orange)
 
 # Charger - Suggested printing order
 ## Beige

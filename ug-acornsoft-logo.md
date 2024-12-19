@@ -64,3 +64,15 @@ Syntax: `EYES <Red> <Green> <Blue>`
 The acceptable range of red, green and blue is 0-255.
 
 This command sets the eye colour of the robot to the specified RGB value.
+
+# Creating the extension
+The easiest method to create the extension is to use an emulator such as BeebEm.  To ensure you have enough RAM use a 6502 second processor (which Logo can use)
+
+1. Load logo on BeebEm (issue *LOGO once both logo ROMs are available)
+1. Open vt2ext.lg in a text editor
+1. Type "EDIT"
+1. Copy and paste the vt2ext.lg contents into the edit window
+1. Press <COPY> (this is usually mapped to the END key)
+1. SAVE "VT2EXT
+
+Note: You probably want to have an ADFS/DFS floppy disc image mounted.  The image can be transferred to a real BBC Micro/Master using a Gotek or similar method.

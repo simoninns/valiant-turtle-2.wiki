@@ -3,7 +3,7 @@ The Valiant Turtle 2 is a differential-drive floor robot inspired by the origina
 
 The robot is designed to be built from 3D printed parts as well as widely available hardware.  The hardware is completely open as is the firmware - covered by either a Creative Commons or GPLv3 license (as appropriate).
 
-![Robot rendering](./assets/robot_render.png)
+![Robot Photo](./assets/VT2_photo.jpg)
 
 # Robot Features
 ## NEMA 17 Stepper motor based differential drive

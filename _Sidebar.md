@@ -5,6 +5,7 @@
 - [Robot Construction](robot-construction)
 - [Battery Construction](battery-construction)
 - [Charger Construction](charger-construction)
+- [Development Stand Construction](development-stand-construction)
 - [Communicator Construction](communicator-construction)
 - [Adapters Construction](adapters-construction)
 

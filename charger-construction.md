@@ -1,3 +1,3 @@
 Just a photo for now...
 
-![Charger and Battery](./asset/photos/charger.jpg)
+![Charger and Battery](./assets/photos/charger.jpg)

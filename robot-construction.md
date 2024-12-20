@@ -5,3 +5,6 @@ Cut 2x 22 AWG red and black wires to 10cm in length. Strip one end to 5mm and so
 
 # Male connector
 The slightly thicker male connector part goes towards the switch.
+
+# Servo cable
+Cut the servo cable to 11cm and re-crimp the 3 pin dupont connector. Note: Alternately just zip-tie the cable to the right length.

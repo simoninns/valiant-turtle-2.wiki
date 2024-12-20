@@ -1,4 +1,19 @@
-# Robot Mainboard
+# DRV8825 Current Limiting
+Note: The current limit should be set BEFORE CONNECTING THE MOTORS.  Too much current to the stepper motor coils can damage the motor.
+
+Connect a multimeter to a convenient ground point (removing the pen servo and using the connector marked "-" works well).  If you have a clipped probe, use it to clip onto the ground point.
+
+The DRV8825 boards must be enabled during this procedure.  Use the MOTOR 1 command or similar to enable the driver boards before continuing.
+
+To increase the current limit value, turn the DRV8825's potentiometer clockwise.  To increase the current limit, turn counter-clockwise.  Use a very small flat bladed screwdriver to turn it.  Be careful as the potentiometer is small - do not use any force when adjusting.
+
+Place the positive multimeter probe onto the top metal part of the DRV8825 board's potentiometer.  The value should be in the region of 0.330 and 0.390 volts (if you are using the recommended stepper motors).  Adjust the potentiometer accordingly until the required range is reached.
+
+If you are not using the recommended stepper motors, please read the DRV8825's datasheet for instructions.
+
+Once the current limit is set, connect the motors and test.
+
+# Robot Mainboard BoM
 ## 8 pin header for DRV8825 breakout boards	
 - Mfr. Part No. M20-7820842
 - Mouser Part No. 855-M20-7820842

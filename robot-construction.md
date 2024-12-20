@@ -5,6 +5,8 @@ Cut 2x 22 AWG red and black wires to 10cm in length. Strip one end to 5mm and so
 
 ![Power and Switch cable](./assets/photos/power_switch_cable.jpg)
 
+Note: The cable to board connector is a JST-XH 5 pin 2.54mm connector.
+
 # Power connector
 The slightly thicker male connector part goes towards the switch.
 

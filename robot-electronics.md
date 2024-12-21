@@ -16,10 +16,13 @@ Once the current limit is set, connect the motors and test.
 # Eyes
 For the eyes the following items are required:
 
-* 2 WS28112B LEDs boards
+* 2 WS28112B LED boards
 * 2.54" pin header (3 pins)
 * 3 wires 16cm in length 24 AWG (black, blue and red)
 
+Place the LED boards in the 3D printed template.  Cable entry should be on the right with the arrows on the LEDs pointing left.
+
+Cut the longer header pins to be the same size on both sides and place in the template grove to straddle the LEDs, then solder in place.
 
 
 # Robot Mainboard BoM

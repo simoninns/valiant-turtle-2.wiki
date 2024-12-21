@@ -13,6 +13,15 @@ If you are not using the recommended stepper motors, please read the DRV8825's d
 
 Once the current limit is set, connect the motors and test.
 
+# Eyes
+For the eyes the following items are required:
+
+* 2 WS28112B LEDs boards
+* 2.54" pin header (3 pins)
+* 3 wires 16cm in length 24 AWG (black, blue and red)
+
+
+
 # Robot Mainboard BoM
 ## 8 pin header for DRV8825 breakout boards	
 - Mfr. Part No. M20-7820842

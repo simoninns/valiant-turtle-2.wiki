@@ -31,6 +31,12 @@ In Case of an Emergency: If a battery catches fire or leaks, evacuate the area a
 - Red output P+ 150mm (to 4mm bullet)
 - Black output P- 150mm (to 4mm bullet)
 
+## Internal battery clips
+The internal battery clips are held together using 2x M3x10mm bolts with M3 nylon nuts. Observe that each clip and pillar has a mating marker dot to ensure the correct orientation.
+
+Insert the metal battery terminals into the clips (and bend them according to the pictures below) before bolting the clips to the top cover of the battery case.
+
+
 Note: For bullet connectors trim the 5mm tinned wire to 3mm
 
 ## Wiring diagram

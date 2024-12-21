@@ -19,11 +19,13 @@ For the eyes the following items are required:
 * 2 WS28112B LED boards
 * 2.54" pin header (3 pins)
 * 3 wires 16cm in length 24 AWG (black, blue and red)
+* JST-XH 3 pin female connector with crimp pins
 
 Place the LED boards in the 3D printed template (Note: The template is designed to be temporarily taped down to the table to make construction easier).  Cable entry should be on the right with the arrows on the LEDs pointing left.
 
 Cut the longer header pins to be the same size on both sides and place in the template grove to straddle the LEDs, then solder in place.
 
+Solder the 3 wires to the right LED.  Black is ground, blue is data and red is +5Vs.
 
 # Robot Mainboard BoM
 ## 8 pin header for DRV8825 breakout boards	

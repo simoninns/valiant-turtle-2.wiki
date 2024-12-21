@@ -10,4 +10,4 @@ Cut 2x 8cm 22 AWG wires red and black.  Strip one end of each to 5mm and solder 
 The slightly thicker male connector part goes towards the PCB with positive on the left.
 
 # Lid
-Place a small amount of superglue on the inside light-pipe support and then insert the lightpipe from the outside of the case.
+Place a small amount of superglue on the inside light-pipe support and then insert the light-pipe from the outside of the case.

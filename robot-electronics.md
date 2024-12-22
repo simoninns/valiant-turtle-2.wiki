@@ -23,9 +23,15 @@ For the eyes the following items are required:
 
 Place the LED boards in the 3D printed template (Note: The template is designed to be temporarily taped down to the table to make construction easier).  Cable entry should be on the right with the arrows on the LEDs pointing left.
 
+![Eyes 1](./assets/photos/eyes1.jpg)
+
 Cut the longer header pins to be the same size on both sides and place in the template grove to straddle the LEDs, then solder in place.
 
+![Eyes 2](./assets/photos/eyes2.jpg)
+
 Solder the 3 wires to the right LED.  Black is ground, blue is data and red is +5Vs.
+
+![Eyes 3](./assets/photos/eyes3.jpg)
 
 # Robot Mainboard BoM
 ## 8 pin header for DRV8825 breakout boards	

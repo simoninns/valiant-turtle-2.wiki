@@ -33,6 +33,10 @@ Solder the 3 wires to the right LED.  Black is ground, blue is data and red is +
 
 ![Eyes 3](./assets/photos/eyes3.jpg)
 
+Crimp the JST-XH connector at the other end of the cable and wire according to the following photo:
+
+![Eyes Connector](./assets/photos/eyes_connector.jpg)
+
 # Robot Mainboard BoM
 ## 8 pin header for DRV8825 breakout boards	
 - Mfr. Part No. M20-7820842

@@ -53,4 +53,6 @@ Stepper -> Robot
 ```
 Cable length is approximately 100mm
 
+![Stepper cable](./assets/photos/stepper_cable.jpg)
+
 Note: The stepper connector is not the same type as the JST-XH used on the robot mainboard. If modifying existing cables it's recommended to keep the 6-pin servo end of the cable, cut to 110mm and then fit a new JST-XH 4 pin according to the pin-outs above.

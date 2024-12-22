@@ -106,8 +106,8 @@ For details of the type of threaded inserts used, please see the following page:
 * Wheel right
 
 ## Transparent
-### 0h10
-* Light pipe
+### 0h20
+* Light pipe (Note: Print at 100% in-fill)
 
 ## Orange
 ### 0h03
@@ -156,7 +156,7 @@ Note: Parts that are designed for an MMU can be combined and printed in a single
 
 ## Transparent
 ### 0h10
-* Light pipe
+* Light pipe (Note: Print at 100% in-fill)
 
 # Acorn Userport Adapter - Suggested printing order
 ## Beige

@@ -26,6 +26,8 @@ The resolution (step size) selector pins (M0, M1, and M2) allow you to select on
 | High	| High	| High	| 1/32 step |
 
 # How to set the current limit?
+Note: This is just generic information - see the robot electronics section for details of how this should be performed on the VT2 robot.
+
 Note: Do this before connecting the motors!
 
 To measure the reference voltage, the driver needs to be powered. The DRV8825 only needs power via VMOT (8.2-45 V) and you need to apply 5 V to RST and SLP otherwise, the driver won’t turn on. It’s best to disconnect the stepper motor while you do this.

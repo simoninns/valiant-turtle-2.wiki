@@ -1,3 +1,6 @@
+# YouTube video
+[VT2 Battery construction video](https://www.youtube.com/watch?v=tuBXiqXXQY0)
+
 # WARNING
 Lithium-ion batteries are powerful energy storage devices, but they come with inherent risks if not handled properly. Improper handling, storage, or use can result in serious consequences, including fire, explosion, chemical burns, and exposure to toxic gases. It is critical to understand the potential hazards before working with or around these batteries.
 

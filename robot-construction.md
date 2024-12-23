@@ -1,3 +1,6 @@
+# YouTube video
+![VT2 Robot construction video](https://www.youtube.com/watch?v=yUQ7HIKU1ps)
+
 # Switch wiring
 Cut 2x 22 AWG white wires to 8cm in length.  Solder to the switch (one middle and one outer terminal on the side of the switch with the groove in the shaft):
 

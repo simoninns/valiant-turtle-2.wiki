@@ -1,3 +1,6 @@
+# YouTube video
+[VT2 Communicator construction video](https://www.youtube.com/watch?v=oUHSfBLWPL8)
+
 # Attaching the PCB
 Make sure the back panel is in place before fitting the PCB. Use 4x M3x5mm bolts to attach the PCB to the base of the communicator case.
 

@@ -1,3 +1,6 @@
+# YouTube video
+[VT2 Charger construction video](https://www.youtube.com/watch?v=TfpR7LjGQ1k)
+
 # Charger 
 ![Charger and Battery](./assets/photos/charger.jpg)
 

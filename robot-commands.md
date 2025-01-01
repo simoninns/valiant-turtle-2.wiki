@@ -5,6 +5,8 @@ Command ID: 1
 Control the state of the motors.
 True = Motors on, False = Motors off
 
+Note: Setting motors to on will reset the robot's origin to the current position (i.e. X = 0, Y = 0 and heading = 0) as if the reset_origin() command was called.
+
 ## forward(distance: float)
 Command ID: 2
 

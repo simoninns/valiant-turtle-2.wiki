@@ -24,6 +24,7 @@ Now place the robot on the calibration sheet and carefully align the centre-poin
 
 [Picture]
 
+## Linear calibration
 Move the robot forwards 100mm and then backward 100mm:
 
 ```
@@ -45,6 +46,42 @@ set_wheel_diameter_calibration 278
 
 Note: If no error is observed, simply leave the calibration at 0.  Since the wheel and O-ring are usually quite accurate (unlike the axel distance) the observed error is usually very small or zero.
 
+## Rotational calibration
+Note: It is important to perform the linear calibration first and set this in the robot (as well as in the spreadsheet) as the rotational calibration is based on this setting.
+
+As before place the robot on the calibration sheet and carefully align the centre-points of the wheels (marked on the side of the robot) with the markings on the calibration sheet.
+
+Now issue the following command to rotate the robot 5 times to the left:
+
+```
+left 1800
+```
+
+If the robot undershoots, issue `left 1` commands until it is correctly aligned on zero degrees.  For overshoot use `right 1` instead.  Keep track of the number of degrees of error in total.
+
+Now enter the error into the spreadsheet (use negative numbers of degrees for undershoot).  This will give you the calibration um.  The actual result depends on the linear calibration, but for 0 linear calibration and -15 degrees undershoot you will get 1851um for example.  Give this calibration to the robot:
+
+```
+set_axel_distance_calibration 1851
+```
+
+Now realign the robot with the calibration sheet and issue the `left 1800` command again.  If the turn isn't accurate, clear the axel calibration with `set_axel_distance_calibration 0` and repeat the rotational calibration steps again.
+
+## Saving the calibration settings
+In order to store the calibration settings to the turtle's EEPROM issue the following command:
+
+```
+save_config
+```
+
+If you want to see the turtle's calibration settings you can use the following two commands:
+
+```
+VT2> get_axel_distance_calibration
+Axel distance calibration: 1729 um
+VT2> get_wheel_diameter_calibration
+Wheel diameter calibration: 0 um
+```
 
 
 

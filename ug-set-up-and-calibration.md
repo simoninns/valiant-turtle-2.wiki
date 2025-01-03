@@ -1,4 +1,54 @@
-# Overview
+# Performing calibration
+Firstly print out a calibration sheet and tape it to a wide-flat surface (a wooden floor or large table).
+
+Power up the Valiant Turtle and run the CLI program:
+
+`python3 vt2_cli.py`
+
+Connect to the turtle and power on the motors:
+
+```
+VT2> connect
+Connected to BLE peripheral.
+VT2> motors on
+```
+
+Clear any existing calibration settings:
+
+```
+VT2> set_wheel_diameter_calibration 0
+VT2> set_axel_distance_calibration 0
+```
+
+Now place the robot on the calibration sheet and carefully align the centre-points of the wheels (marked on the side of the robot) with the markings on the calibration sheet:
+
+[Picture]
+
+Move the robot forwards 100mm and then backward 100mm:
+
+```
+VT2> forward 100
+X=100.0 mm, Y=0.0 mm, Heading=0.0 degrees
+VT2> backward 100
+X=0.0 mm, Y=0.0 mm, Heading=0.0 degree
+```
+
+Note: for more accuracy you can repeat the forward/backward motions several times which will show a bigger error that may be easier to read.
+
+Take note of the overshoot/undershoot.  If the robot stops in front of the starting line there is undershoot - if behind the starting line you have overshoot.
+
+Put the amount of error into the Linear calibration section of the Calibration spreadsheet. For example, if the expected distance was 200mm (one time forwards and backwards) and the result was an overshoot of 1 mm, you will need to use 278um calibration:
+
+```
+set_wheel_diameter_calibration 278
+```
+
+Note: If no error is observed, simply leave the calibration at 0.  Since the wheel and O-ring are usually quite accurate (unlike the axel distance) the observed error is usually very small or zero.
+
+
+
+
+# Technical Overview
 There are two different calibrations that affect the accuracy of a differential drive robot; namely the wheel diameter and the axel distance (the distance between the wheels).  The wheel diameter calibration changes both linear and rotational accuracy and the axel distance changes only the rotational accuracy.  Therefore it is necessary to calibrate wheel diameter first.
 
 Note: The required calibration spreadsheet is located in the documentation folder of the git repo as VT2_Calibrations.ods (LibreOffice open document spreadsheet).

@@ -22,7 +22,7 @@ VT2> set_axel_distance_calibration 0
 
 Now place the robot on the calibration sheet and carefully align the centre-points of the wheels (marked on the side of the robot) with the markings on the calibration sheet:
 
-[Picture]
+![Robot on the calibration sheet](./assets/calibration_sheet.jpg)
 
 ## Linear calibration
 Move the robot forwards 100mm and then backward 100mm:

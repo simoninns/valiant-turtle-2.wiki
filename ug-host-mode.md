@@ -1,27 +1,35 @@
 # Overview
-The host mode is a byte-orientated command mode designed for use with older 8-bit retro hosts.  Instead of a complex interactive CLI it uses a simple bytes-in, bytes-out approach.
+The communicators serial comms mode is a byte-orientated command mode designed for use with older 8-bit retro hosts.  Instead of a complex interactive CLI it uses a simple bytes-in, bytes-out approach.
 
-The host must first get the communicator into host mode by sending "HOST<CR>" or "host<CR>" (note: if the communicator is already in host mode then it will ignore this request silently).
-
-Then the host sends little-endian 16-bit unsigned values for the command and parameters:
+Then the host sends little-endian 16-bit signed values for the command and parameters:
 ```
 <command ID><parameter0><parameter1><parameter2><parameter3>
 ```
-Note that host mode only enforces the minimum number of required parameters.  To decrease host program complexity it is fine to send all three parameters for all commands (even those that require no parameters).
+Note that 4 parameters must be sent regardless of the command.  Unused parameters should have a value of zero.
 
-In return the communicator will respond with 3 bytes.  The first byte is an unsigned response code which will be one of the following:
+Valid command IDs are as follows (Note: Command IDs start from 32 to avoid clashing with ASCII control characters):
 ```
-0 - OK (command processed)
-1 - TIMEOUT (a timeout occurred)
-2 - DISCONNECTED (the robot has disconnected)
-3 - ERROR (command processing failed)
-4 - TOOFEW (too few parameters supplied)
-5 - TOOMANY (too many parameters supplied)
-6 - INVALID (one or more parameters was invalid/out of range)
-7 - UNKNOWN (and unknown error occurred)
+Command ID 32: 65 Motors [0=Off, 1=On]
+Command ID 33: 66 Forward [mm]
+Command ID 34: 67 Backward [mm]
+Command ID 35: 68 Left [degrees]
+Command ID 36: 69 Right [degrees]
+Command ID 37: 70 Penup
+Command ID 38: 71 Pendown
+Command ID 39: 72 Eyes [red] [green] [blue]
+Command ID 40: 73 isDown (Pen)
+Command ID 41: 74 Get power mV
+Command ID 42: 75 Get power mA
+Command ID 43: 76 Get power mW
 ```
-Note that "TOOMANY" should not occur when using host mode and is included for compatibility with interactive mode.
+The command IDs are local to the serial host interface (and are mapped to the robot's firmware commands which may have completely different IDs).
 
-The remaining 2 bytes are a little-endian signed 16-bit number which is either -1 (command has no response) or a number representing the response of the command (for example, the get-mv command could response 11765 for 11.7V power level).
+In return the communicator will respond with 3 bytes.  The first byte is an unsigned result code which will be one of the following:
+```
+-1: Error
+ 0: OK
+```
+
+The remaining 2 bytes are a little-endian signed 16-bit number which is either -1 (command has no response) or a number representing the response of the command (for example, the 'Get power mV' command could response 11765 for 11.7V power level).
 
 The response is only send by the communicator once the robot has finished processing the command and, as such, can be used as an indicator that the command is complete and the robot is ready for the next command.

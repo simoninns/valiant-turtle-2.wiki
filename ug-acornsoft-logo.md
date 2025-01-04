@@ -72,10 +72,10 @@ The easiest method to create the extension is to use an emulator such as BeebEm.
 
 1. Load logo on BeebEm (issue *LOGO once both logo ROMs are available)
 1. Open vt2ext.lg in a text editor
-1. Type "EDIT"
+1. Type `EDIT`
 1. Copy and paste the vt2ext.lg contents into the edit window
 1. Press `<COPY>` (this is usually mapped to the END key)
 1. Logo will list all the defined procedures as "<name> defined"
-1. SAVE "VT2EXT
+1. `SAVE "VT2EXT`
 
 Note: You probably want to have an ADFS/DFS floppy disc image mounted.  The image can be transferred to a real BBC Micro/Master using a Gotek or similar method.

@@ -1,3 +1,5 @@
+Note: This is superseded by the python3 vt2_cli.py application.
+
 The interactive mode is a serial-shell designed for human-machine interaction (for machine to machine see host mode).
 
 # Supported commands

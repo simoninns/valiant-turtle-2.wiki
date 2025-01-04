@@ -1,7 +1,7 @@
 # Overview
 The communicators serial comms mode is a byte-orientated command mode designed for use with older 8-bit retro hosts.  Instead of a complex interactive CLI it uses a simple bytes-in, bytes-out approach.
 
-Then the host sends little-endian 16-bit signed values for the command and parameters:
+Then the host sends 5 little-endian 16-bit signed values; one for the command ID and four for the parameters:
 ```
 <command ID><parameter0><parameter1><parameter2><parameter3>
 ```
@@ -14,10 +14,10 @@ Command ID 33: 66 Forward [mm]
 Command ID 34: 67 Backward [mm]
 Command ID 35: 68 Left [degrees]
 Command ID 36: 69 Right [degrees]
-Command ID 37: 70 Penup
-Command ID 38: 71 Pendown
+Command ID 37: 70 Pen up
+Command ID 38: 71 Pen down
 Command ID 39: 72 Eyes [red] [green] [blue]
-Command ID 40: 73 isDown (Pen)
+Command ID 40: 73 is pen down? (Pen)
 Command ID 41: 74 Get power mV
 Command ID 42: 75 Get power mA
 Command ID 43: 76 Get power mW

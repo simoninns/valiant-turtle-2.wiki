@@ -24,10 +24,10 @@ Command ID 43: Get power mW
 ```
 The command IDs are local to the serial host interface (and are mapped to the robot's firmware commands which may have completely different IDs).
 
-In return the communicator will respond with 3 bytes.  The first byte is an unsigned result code which will be one of the following:
+In return the communicator will respond with 3 bytes.  The first byte is an unsigned 8-bit result code which will be one of the following:
 ```
--1: Error
  0: OK
+ 1: Error
 ```
 
 The remaining 2 bytes are a little-endian signed 16-bit number which is either -1 (command has no response) or a number representing the response of the command (for example, the 'Get power mV' command could response 11765 for 11.7V power level).

@@ -70,7 +70,7 @@ This command sets the eye colour of the robot to the specified RGB value.
 # Creating the extension
 The easiest method to create the extension is to use an emulator such as BeebEm.  To ensure you have enough RAM use a 6502 second processor (which Logo can use)
 
-1. Load logo on BeebEm (issue *LOGO once both logo ROMs are available)
+1. Load logo on BeebEm (issue `*LOGO` once both logo ROMs are available)
 1. Open vt2ext.lg in a text editor
 1. Type `EDIT`
 1. Copy and paste the vt2ext.lg contents into the edit window

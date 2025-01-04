@@ -1,6 +1,8 @@
 # Overview
 In the source repository is vt2ext.lg - this is an extension file for Acornsoft Logo on the BBC Micro and Master computers.
 
+Note: It is highly recommended to run Acornsoft Logo with a 6502 second processor.  Otherwise it is extremely memory-limited.
+
 For all floor turtles there are a 'standard' set of basic commands: BACK (BK), EXPLORE, FLOOR, FORWARD (FD), HOOT, LEFT (LT), PENDOWN(PD), PENUP(PU), PENUPQ, RIGHT(RT), SCREEN and SENSE.
 
 # Supported primitives

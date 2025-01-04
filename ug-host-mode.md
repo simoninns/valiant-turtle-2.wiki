@@ -9,18 +9,18 @@ Note that 4 parameters must be sent regardless of the command.  Unused parameter
 
 Valid command IDs are as follows (Note: Command IDs start from 32 to avoid clashing with ASCII control characters):
 ```
-Command ID 32: 65 Motors [0=Off, 1=On]
-Command ID 33: 66 Forward [mm]
-Command ID 34: 67 Backward [mm]
-Command ID 35: 68 Left [degrees]
-Command ID 36: 69 Right [degrees]
-Command ID 37: 70 Pen up
-Command ID 38: 71 Pen down
-Command ID 39: 72 Eyes [red] [green] [blue]
-Command ID 40: 73 is pen down? (Pen)
-Command ID 41: 74 Get power mV
-Command ID 42: 75 Get power mA
-Command ID 43: 76 Get power mW
+Command ID 32: Motors [0=Off, 1=On]
+Command ID 33: Forward [mm]
+Command ID 34: Backward [mm]
+Command ID 35: Left [degrees]
+Command ID 36: Right [degrees]
+Command ID 37: Pen up
+Command ID 38: Pen down
+Command ID 39: Eyes [red] [green] [blue]
+Command ID 40: Is pen up?
+Command ID 41: Get power mV
+Command ID 42: Get power mA
+Command ID 43: Get power mW
 ```
 The command IDs are local to the serial host interface (and are mapped to the robot's firmware commands which may have completely different IDs).
 

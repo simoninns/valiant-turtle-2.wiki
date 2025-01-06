@@ -38,6 +38,8 @@ Crimp the JST-XH connector at the other end of the cable and wire according to t
 ![Eyes Connector](./assets/photos/eyes_connector.jpg)
 
 # Robot Mainboard BoM
+Note: Verify with KiCAD BoM (which should be considered the master-list)
+
 ## 8 pin header for DRV8825 breakout boards	
 - Mfr. Part No. M20-7820842
 - Mouser Part No. 855-M20-7820842
@@ -99,6 +101,8 @@ Crimp the JST-XH connector at the other end of the cable and wire according to t
 
 ## 74HCT14
 TBA
+http://www.ti.com/lit/gpn/sn74HC14
+Package_SO:SO-14_3.9x8.65mm_P1.27mm
 
 ## WS2812 (for PCB)
 - Manufacturer Part Number: COM-16346
@@ -114,40 +118,10 @@ TBA
 - LED Lighting Development Tools Smart LED pixel board, WS2812B
 - Note: Widely available on Amazon
 
-# BoM Crosscheck
+## JST_XH Connectors
+2.50mm JST_XH connectors can be source from low-cost suppliers such as Amazon.
 
-| Reference | Value | Datasheet | Footprint | Qty | DNP |
-|-----------|-------|-----------|-----------|-----|-----|
-| A1 | RaspberryPi_Pico_W | https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf | Module_RaspberryPi_Pico:RaspberryPi_Pico_Common | 1 | 
-| A2,A3 | DRV8825_Breakout |  | Module:Pololu_Breakout-16_15.2x20.3mm | 2 | 
-| C1,C2,C4,C7,C11,C14,C15,C16,C17,C18 | 100nF | ~ | Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | 10 | 
-| C3,C5,C6,C8 | 100uF | ~ | Capacitor_SMD:CP_Elec_8x6.2 | 4 | 
-| C9 | 1000uF | ~ | Capacitor_SMD:CP_Elec_10x10.5 | 1 | 
-| C10 | 1uF | ~ | Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | 1 | 
-| C12,C13 | 10uF Tant | ~ | Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_Pad1.50x2.35mm_HandSolder | 2 | 
-| D1 | SS34 3A | ~ | Diode_SMD:D_SMC_Handsoldering | 1 | 
-| D2 | Power LED | ~ | LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder | 1 | 
-| D3,D4,D5 | WS2812B | https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf | LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm | 3 | 
-| H1,H2,H3 | Body_MountingHole | ~ | MountingHole:MountingHole_3.2mm_M3 | 3 | 
-| H4,H5,H6,H7 | Aux_MountingHole | ~ | MountingHole:MountingHole_3.2mm_M3 | 4 | 
-| J1 | Qwiic0 (NF) | ~ | Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal | 1 | 
-| J2 | USART Header | ~ | Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical | 1 | 
-| J3 | Qwiic1 | ~ | Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal | 1 | 
-| J4 | Exp. Header | ~ | Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical | 1 | 
-| J5 | Pen Servo Header | ~ | Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical | 1 | 
-| J6 | Power Expansion | ~ | Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical | 1 | 
-| J7 | Left Motor | ~ | Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical | 1 | 
-| J8 | Right Motor | ~ | Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical | 1 | 
-| J9 | Battery | ~ | Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical | 1 | 
-| J10 | Eyes | ~ | Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical | 1 | 
-| L1 | 100uH 3A | ~ | Bourns_Inductor:Inductor_SDR1307 | 1 | 
-| R1,R2,R3,R4 | 10K | ~ | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 4 | 
-| R5 | 1K | ~ | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 1 | 
-| R6 | 100R | ~ | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 1 | 
-| U1 | 24LC16BT-I/OT | http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8859-SEEPROM-AT24CS16-Datasheet.pdf | Package_TO_SOT_SMD:SOT-23-5 | 1 | 
-| U2 | LM2576S-5 | http://www.ti.com/lit/ds/symlink/lm2576.pdf | Package_TO_SOT_SMD:TO-263-5_TabPin3 | 1 | 
-| U3 | INA260 | http://www.ti.com/lit/ds/symlink/ina260.pdf | Package_SO:TSSOP-16_4.4x5mm_P0.65mm | 1 | 
-| U4 | LM1117MP-3.3 | http://www.ti.com/lit/ds/symlink/lm1117.pdf | Package_TO_SOT_SMD:SOT-223-3_TabPin2 | 1 | 
-| U5 | 74HCT14 | http://www.ti.com/lit/gpn/sn74HC14 | Package_SO:SO-14_3.9x8.65mm_P1.27mm | 1 | 
-
-
+* 1x 6 pin
+* 1x 5 pin
+* 2x 4 pin
+* 1x 3 pin

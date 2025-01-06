@@ -17,12 +17,22 @@ JST_XH 2.50mm 4 pin connector
 
 ## Qwiic connector (vertical)
 J3, Qwiic1, ~, Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical, 1, 
+- Mouser No: 485-4328 
+- Mfr. No: 4328   
+- Adafruit  
+- Adafruit Accessories 1mm 4-pin Vertical Connector - JST SH Compatible - 10 pack - Qwiic Compatible 
 
 ## DE9 Female (low density)
-J4, DE9_Receptacle_MountingHoles, ~, Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm, 1, 
+- Distrelec Article Number: 303-87-604
+- Manufacturer Part Number: 618009233821
+- Manufacturer:Würth Elektronik
+- D-Sub Connector, 10.3mm, Angled, Socket, DE-9, PCB Pins, Black
 
 # DA15 Male (low density)
-J5, DA15_Plug_MountingHoles, ~, Connector_Dsub:DSUB-15_Male_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm, 1, 
+- Mouser No: 523-L77SDA15S1ACH3F 
+- Mfr. No: L77SDA15S1ACH3F    
+- Amphenol Commercial Products  
+- D-Sub Standard Connectors D-SUB  
 
 ## ZXMN3A01F
 - Mouser No: 522-ZXMN3A01FTA 

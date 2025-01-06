@@ -1,6 +1,8 @@
 # Communicator BoM
 Note: Verify with KiCAD BoM (which should be considered the master-list)
 
+Note: The IR LEDs, DE15 connector, MS23017_SS, ZXMN3A01F and BSS138s are only required for legacy VT1 support and can be omitted if not required. See schematic for details.
+
 ## OSRAM SFH4557 IR LED
 - Mouser No: 720-SFH4557
 - Mfr. No: SFH 4557 

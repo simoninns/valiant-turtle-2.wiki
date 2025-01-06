@@ -29,7 +29,6 @@
 
 ## User Guides
 - [Set-up and calibration](ug-set-up-and-calibration)
-- [Interactive Mode](ug-interactive-mode)
 - [Host Mode](ug-host-mode)
 - [Acornsoft Logo Extension](ug-acornsoft-logo)
 

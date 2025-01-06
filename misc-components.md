@@ -51,7 +51,7 @@ Mini SPST AC 125V 6A 3-Pin 2-Pin ON Mode Switches
 ![Bullet Connectors](./assets/4mm_bullet.png)
 
 # 3M Bumpon feet
-13mm 3M bumpon feet (square).  Charger requires 4.  Communicator requires 4.
+13mm 3M bumpon feet (square).  Charger requires 4.  Communicator requires 4. Development stand requires 3.
 
 # Super Glue
 Most instant bond glues will work.  I used UHU Super Glue - ultra fast liquid.  The liquid flows easier into parts for better bonds. Gel can be used, but is more difficult to apply in small spaces.

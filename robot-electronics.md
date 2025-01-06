@@ -99,10 +99,11 @@ Note: Verify with KiCAD BoM (which should be considered the master-list)
 - Microchip
 - 24LC16BT-I/OT - EEPROM I²C / 2-Wire Serial 16KB 400kHz 900ns SOT-23, Microchip
 
-## 74HCT14
-TBA
-http://www.ti.com/lit/gpn/sn74HC14
-Package_SO:SO-14_3.9x8.65mm_P1.27mm
+## 74HCT14D
+- Mfr. Part No. 74HCT14D(BJ)
+- Mouser Part No. 757-74HCT14DBJ
+- Toshiba
+- Inverters 74HC CMOS logic IC series 5.5V 14 pins
 
 ## WS2812 (for PCB)
 - Manufacturer Part Number: COM-16346

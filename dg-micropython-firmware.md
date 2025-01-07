@@ -1,3 +1,5 @@
+Note: This section is just for reference - both the communicator and the robot can use the standard Raspberry Pi release of micropython.  This section details how you can move REPL to another serial port on the Pico if desired.
+
 Get the MicroPython source code:
 ```
 cd ~/builds/

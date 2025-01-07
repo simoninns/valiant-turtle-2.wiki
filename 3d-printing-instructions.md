@@ -39,7 +39,7 @@ Print settings:
 * .20mm (Quality)
 * 15% infill (Gyroid)
 
-If supports are required they should be found in the `stl_support_enforcers` directory.  Support enforcers should share the same name as the associated part with "_support_enforcer" prepended to the filename.
+If supports are required they should be found in the `stl_support_enforcers` directory.  Support enforcers should share the same name as the associated part with "_support_enforcer" appended to the filename.
 
 ## Orientation
 All printable STL files should already be in the correct orientation for printing so no rotation should be required.

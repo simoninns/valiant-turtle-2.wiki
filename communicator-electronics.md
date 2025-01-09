@@ -1,5 +1,5 @@
 # Communicator BoM
-Note: Verify with KiCAD BoM (which should be considered the master-list)
+Note: Verify with KiCAD BoM (which should be considered the master-list)  - The wiki may not show passives, connectors or 3rd party boards.
 
 Note: The IR LEDs, DE15 connector, MS23017_SS, ZXMN3A01F and BSS138s are only required for legacy VT1 support and can be omitted if not required. See schematic for details.
 

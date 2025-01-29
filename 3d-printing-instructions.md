@@ -70,6 +70,8 @@ For details of the type of threaded inserts used, please see the following page:
 * Pen holder top small
 * Servo horn (with support enforcer)
 
+Note: The pen holders have fairly thin "teeth" that grip the pen.  The holder is angled so the layers of the teeth are not lined up with the base of the teeth (to make it stronger).  If you have issues with teeth snapping off under normal use, try to reduce cooling or use a higher-quality filament.
+
 ### 4h45
 * Battery pack BMS bracket
 * Stand lower cover (with support enforcer)

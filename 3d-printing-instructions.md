@@ -5,6 +5,8 @@ The colour of the filament is not important (except for the transparent parts de
 
 In order to see the original colour of the various parts simply load them in OpenSCAD and set the rendering mode to "Display". This will colour the various parts according to the project's original colour-scheme.
 
+Note that the design makes use of **Support Enforcers** to control the generation of support material as required by the model.  For best results use a slicer that supports loading support enforcer models as STL (such as PrusaSlicer).
+
 ## Beige PETG
 The beige parts are printed using Das Filament Beige PETG:
 

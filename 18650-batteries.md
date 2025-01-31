@@ -1,6 +1,8 @@
 # Overview
 The project can use most 18650s Li-Ion batteries (without protection).  The battery used for testing is shown below.
 
+Note: A minimum of 8A continuous discharge is recommended if you are purchasing different batteries from those mentioned below.
+
 ## Samsung INR18650-25S
 - Flat-top positive terminal
 - 2500mAh

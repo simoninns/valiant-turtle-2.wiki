@@ -45,8 +45,8 @@ Mini SPST AC 125V 6A 3-Pin 2-Pin ON Mode Switches
 
 ![Toggle Switch](./assets/toggle_switch.jpg)
 
-# 4mm Bullet Connectors
-4mm gold-plated bullet connectors are commonly used in remote-control vehicle power connections.  
+# 3.5mm Bullet Connectors
+3.5mm gold-plated bullet connectors are commonly used in remote-control vehicle power connections.  
 
 The following photo shows the measurements of the bullet connectors used in the test robot builds:
 ![Bullet Connectors](./assets/4mm_bullet.jpg)

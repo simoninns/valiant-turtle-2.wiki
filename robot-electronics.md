@@ -46,6 +46,12 @@ Note: Verify with KiCAD BoM (which should be considered the master-list) - The w
 - Harwin
 - Headers & Wire Housings 8 PIN SIL VERTICAL SOCKET GOLD+TIN
 
+## 20 Pin headers for Raspberry Pico (optional, 2 required)
+- Mfr. Part No. 61302011821
+- Mouser Part No. 710-61302011821
+- Wurth Elektronik
+- Headers & Wire Housings WR-PHD 2.54mm Socket Header 20 pins
+
 ## SS34 Schottky Diode
 - Mfr. Part No. B340-13-F
 - Mouser Part No. 621-B340-F

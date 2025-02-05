@@ -43,6 +43,8 @@ Insert the metal battery terminals into the clips (and bend them according to th
 
 Once the clips are in place the BMS holder can be superglued to the top cover.
 
+The BMS board should be attached to the holder using 3M VHB double-sided tape (cut to the correct size).
+
 ## Wiring diagram
 ![Battery Pack Wiring 1](./assets/battery_pack1.png)
 ![Battery Pack Wiring 1](./assets/battery_pack2.png)

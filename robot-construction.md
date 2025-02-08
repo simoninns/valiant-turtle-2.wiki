@@ -20,3 +20,5 @@ Cut the servo cable to 11cm and re-crimp the 3 pin dupont connector. Note: Alter
 
 ![9G Servo](./assets/photos/servo_9g.jpg)
 
+# Servo horn position
+It is recommended to either refrain from mounting the servo or servo horn until after the mainboard electronics are ready and the firmware installed otherwise incorrect horn position can cause the servo to collide with the servo holder and damage the servo.  Once the robot is powered up (and running firmware), attach the servo and it will move (by default to the pen up position).  Then attach the servo horn pointing straight up (i.e. 90 degrees from the wide part of the servo body).  Use the CLI to test pen-up and pen-down positions, then attach the servo to the robot's body.

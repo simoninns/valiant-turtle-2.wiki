@@ -1,4 +1,7 @@
 # BBC Micro User-port to Valiant Parallel adaptor
+## Screws
+The adaptor case is held together using 2 M3x16 bolts and 2 M3 nuts.
+
 ## 15P Female DSUB
 - Mfr. Part No. L77SDA15S1ACH3F 
 - Mouser Part No. 523-L77SDA15S1ACH3F

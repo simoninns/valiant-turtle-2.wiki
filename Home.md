@@ -5,6 +5,10 @@ The robot is designed to be built from 3D printed parts as well as widely availa
 
 ![Robot Photo](./assets/VT2_photo.jpg)
 
+Note that the project includes both a robot and a communicator.  The robot uses BLE (Bluetooth Low Energy) for communication and does not require the communicator for use with a modern PC (any modern BT USB adapter will work).
+
+The communicator is only required when using the robot with retro computers.  Please see the section on the [communicator's electronics](communicator-electronics) for more details.
+
 # Robot Features
 ## NEMA 17 Stepper motor based differential drive
 The robot is propelled by two independently controlled NEMA 17 stepper motors.  The drive electronics supports accurate micro-stepping as well as torque holding; this allows accurate movement with the possibility of rapid velocities when moving.  The stepper motors are small, light and cost effective.

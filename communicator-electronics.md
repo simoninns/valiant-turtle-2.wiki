@@ -1,3 +1,10 @@
+# Overview
+The communicator is only required when using the Valiant Turtle 2 with a retro computer such as the Acorn BBC Micro or Acorn BBC Master.
+
+The only required connection between the retro host and the communicator is RS232/RS432.  When using the communicator with the Valiant Turtle 2 all wireless communication is provided by the on-board Raspberry Pico's BLE Bluetooth module.
+
+The communicator supports additional use-cases and functions allow it to be used as a replacement for the original Valiant Turtle's Infrared Commander.  The communicator provides an optional parallel port interface and an IR communications stage.  These options are *not required* for use with the Valiant Turtle 2.  Please study the schematics for more details.
+
 # Communicator BoM
 Note: Verify with KiCAD BoM (which should be considered the master-list)  - The wiki may not show passives, connectors or 3rd party boards.
 

@@ -38,8 +38,8 @@ J3, Qwiic1, ~, Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical, 1,
 - D-Sub Connector, 10.3mm, Angled, Socket, DE-9, PCB Pins, Black
 
 ## DA15 Male (low density)
-- Mouser No: 523-L77SDA15S1ACH3F 
-- Mfr. No: L77SDA15S1ACH3F    
+- Mouser No: 523-L717SDA15P1ACH3F
+- Mfr. No: L717SDA15P1ACH3F 
 - Amphenol Commercial Products  
 - D-Sub Standard Connectors D-SUB  
 

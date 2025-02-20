@@ -82,8 +82,8 @@ Note: Verify with KiCAD BoM (which should be considered the master-list) - The w
 - Microchip Technology 	Switching Voltage Regulators 3A Step-Down SMPS Regulator
 
 ## INA260 Power monitor
-- Mfr. Part No. INA260AIPW
-- Mouser Part No. 595-INA260AIPW
+- Mouser No: 595-INA260AIPWR
+- Mfr. No: INA260AIPWR 
 - Texas Instruments 
 - Current & Power Monitors & Regulators 36V, 16-bit, precision i2c output current/voltage/power monitor w/ int. shunt resistor 16-TSSOP -40 to 125
  

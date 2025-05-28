@@ -155,8 +155,10 @@ Note: Parts that are designed for an MMU can be combined and printed in a single
 * Lid (with support enforcer)
 
 ## Black
-### 6h00
+### 6h20
 * Base
+* Connector back (with support enforcer)
+* Connector front (with support enforcer)
 
 ## Transparent
 ### 0h10
